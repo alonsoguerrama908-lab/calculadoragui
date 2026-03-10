@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>AppEjercicios</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ==============================
+   Estilo general de la aplicación
+   ============================== */
+
+QMainWindow {
+    background-color: #f5f6f7;
+    font-family: &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Arial;
+    font-size: 18pt;
+    color: #333333;
+}
+
+
+/* ==============================
+   Barra de menú
+   ============================== */
+
+QMenuBar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dcdcdc;
+    padding: 4px;
+    spacing: 10px;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 8px 16px;
+    margin: 2px;
+    border-radius: 4px;
+}
+
+QMenuBar::item:selected {
+    background-color: #e8f0fe;
+    color: #1a73e8;
+}
+
+QMenuBar::item:pressed {
+    background-color: #d2e3fc;
+}
+
+
+/* ==============================
+   Menús desplegables
+   ============================== */
+
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    padding: 6px;
+}
+
+QMenu::item {
+    padding: 10px 28px;
+    border-radius: 4px;
+}
+
+QMenu::item:selected {
+    background-color: #e8f0fe;
+    color: #1a73e8;
+}
+
+QMenu::item:disabled {
+    color: #aaaaaa;
+}
+
+
+/* ==============================
+   Separadores
+   ============================== */
+
+QMenu::separator {
+    height: 1px;
+    background: #e0e0e0;
+    margin: 6px 10px;
+}
+
+
+/* ==============================
+   Indicador de submenú
+   ============================== */
+
+QMenu::right-arrow {
+    width: 12px;
+    height: 12px;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>44</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuEjercicios">
+    <property name="title">
+     <string>Ejercicios</string>
+    </property>
+    <addaction name="actionCalculadora"/>
+    <addaction name="actionGrados"/>
+    <addaction name="actionDistancia_entre_Numeros"/>
+    <addaction name="actionKm_a_Millas"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuEjercicios"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionCalculadora">
+   <property name="text">
+    <string>Calculadora</string>
+   </property>
+  </action>
+  <action name="actionGrados">
+   <property name="text">
+    <string>Grados</string>
+   </property>
+  </action>
+  <action name="actionDistancia_entre_Numeros">
+   <property name="text">
+    <string>Distancia entre Numeros</string>
+   </property>
+  </action>
+  <action name="actionKm_a_Millas">
+   <property name="text">
+    <string>Km a Millas</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
